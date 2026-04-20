@@ -16,7 +16,7 @@ The fun part — it jumps **179 degrees** per step, not 1. The cursor zigzags al
 
 I wrote a blog post about how I built this, the failed attempts, and why 179 works but 180 doesn't:
 
-**[Read the blog post →]([https://dev.to/sanz](https://dev.to/sanz21/circle-without-circle-in-nealfun-4acl))**
+**[Read the blog post →](https://dev.to/sanz21/circle-without-circle-in-nealfun-4acl)**
 
 ---
 
